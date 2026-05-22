@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+.DS_Store
+
+postgres_data/
+filestore/
+
+.env
+
+.idea/
+.vscode/
+
+*.log
