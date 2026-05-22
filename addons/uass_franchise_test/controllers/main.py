@@ -37,8 +37,11 @@ class UassStudentController(http.Controller):
             })
 
         return request.make_response(
-            json.dumps(result, indent=4),
+            json.dumps(
+             result,
+             indent=4,
+             ensure_ascii=False
+            ),
             headers=[
                 ('Content-Type', 'application/json')
-            ]
-        )
+            ])
