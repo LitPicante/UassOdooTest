@@ -43,5 +43,5 @@ class UassStudentController(http.Controller):
              ensure_ascii=False
             ),
             headers=[
-                ('Content-Type', 'application/json')
+                ('Content-Type', 'application/json; charset=utf-8')
             ])
