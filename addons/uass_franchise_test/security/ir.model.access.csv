@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_uass_franchise,uass.franchise,model_uass_franchise,,1,1,1,1
+access_uass_course,uass.course,model_uass_course,,1,1,1,1
+access_uass_student,uass.student,model_uass_student,,1,1,1,1
