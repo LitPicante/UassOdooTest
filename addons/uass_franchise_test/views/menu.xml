@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<odoo>
+
+    <menuitem
+        id="menu_uass_root"
+        name="UASS Test"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_uass_franchise"
+        name="Franchises"
+        parent="menu_uass_root"
+        action="action_uass_franchise"
+        sequence="1"
+    />
+
+    <menuitem
+        id="menu_uass_course"
+        name="Courses"
+        parent="menu_uass_root"
+        action="action_uass_course"
+        sequence="2"
+    />
+
+    <menuitem
+        id="menu_uass_student"
+        name="Students"
+        parent="menu_uass_root"
+        action="action_uass_student"
+        sequence="3"
+    />
+
+</odoo>
