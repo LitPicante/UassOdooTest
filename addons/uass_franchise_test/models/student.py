@@ -1,4 +1,5 @@
 from odoo import models, fields, api
+from odoo.exceptions import ValidationError
 
 
 class UassStudent(models.Model):
@@ -61,3 +62,18 @@ class UassStudent(models.Model):
                 franchise = record.admission_franchise_id
 
             record.computed_franchise_id = franchise
+
+    @api.constrains('course_id')
+    def _check_parent_course_assignment(self):
+
+        for record in self:
+
+            if (
+                record.course_id
+                and record.course_id.child_ids
+            ):
+
+                raise ValidationError(
+                    'Students cannot be assigned '
+                    'to parent courses.'
+                )
